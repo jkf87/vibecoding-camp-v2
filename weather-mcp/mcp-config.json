@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "weather-server": {
+      "command": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+      "args": [
+        "-m",
+        "mcp.server.fastmcp",
+        "run",
+        "/Users/conanssam-m4/mcp-1112-2/weather-mcp/server.py"
+      ],
+      "env": {}
+    }
+  }
+}
